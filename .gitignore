@@ -1,3 +1,6 @@
 
 *.pdf
-/data/fichiers csv/data/
+/data/data brut/
+/data/exports/
+/script-tab-asma/dataset_enrichi_alertes.parquet
+

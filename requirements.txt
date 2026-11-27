@@ -3,3 +3,16 @@ numpy
 matplotlib
 openpyxl
 scikit-learn
+tqdm
+polars
+pyparsing
+pyarrow
+polars-runtime-32
+pillow
+kiwisolver
+fonttools
+cycler
+contourpy
+polars
+matplotlib
+seaborn
